@@ -13,15 +13,20 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Bound binary product packing in every power of a nonlinear irreducible",
-      "status": "approved",
-      "points": "0",
+      "status": "credited",
+      "points": "400",
+      "awardBudget": "500",
+      "initialPaid": "400",
+      "impactReserve": "100",
+      "reserveReturned": "0",
+      "reserveSettled": false,
       "impact": null,
       "dependencies": [
         "pr-93-892cb0a1f09e-e5349db7dc6b"
       ],
       "report": "reports/pr-227-b6bc23430ded-10a4815b0e9f.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47697554130",
-      "updatedAt": "2026-12-06T22:05:22.650Z",
+      "updatedAt": "2026-12-06T22:05:28.287Z",
       "commentId": 7464316961,
       "needsResume": true
     },

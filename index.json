@@ -15,6 +15,23 @@
       "title": "Derived interactive soundness of the 24-round Keccak GKR schedule over KoalaBear^5",
       "status": "credited",
       "points": "800",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "800",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "800",
+        "problem": "keccak-proving",
+        "returned_points": "160",
+        "total_award_budgets": "37100",
+        "total_awarded": "36980",
+        "total_impact_points": "2042",
+        "total_initial_points": "34938",
+        "total_note_points": "7500",
+        "total_reserved_points": "120",
+        "total_returned_points": "3758",
+        "transferable": false
+      },
       "awardBudget": "800",
       "initialPaid": "640",
       "impactReserve": "160",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-159-fb8c5db0a67c-b974f9a5a4d9.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47682949555",
-      "updatedAt": "2026-12-06T19:38:53.169Z",
+      "updatedAt": "2026-12-06T19:39:00.231Z",
       "commentId": 7459963867,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-154-24aef591bd51-01a1474f02e2",

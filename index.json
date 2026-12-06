@@ -13,15 +13,20 @@
       "evidenceKind": "research-note",
       "verification": "not-formal",
       "title": "A batching rank argument for shared circuits computing full Keccak permutations",
-      "status": "approved",
-      "points": "0",
+      "status": "credited",
+      "points": "300",
+      "awardBudget": "300",
+      "initialPaid": "300",
+      "impactReserve": "0",
+      "reserveReturned": "0",
+      "reserveSettled": true,
       "impact": null,
       "dependencies": [
         "pr-19-f80dc2b950c2-d6c4de0693d7"
       ],
       "report": "reports/pr-45-e42e64fd6012-3028089c2183.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47713231608",
-      "updatedAt": "2026-12-06T23:35:20.742Z",
+      "updatedAt": "2026-12-06T23:35:25.418Z",
       "commentId": 7437863369,
       "needsResume": true
     },

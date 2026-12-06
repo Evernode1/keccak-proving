@@ -15,18 +15,38 @@
       "title": "Share Keccak round-two gates across affine Solidity slot batches",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "300",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "300",
+        "problem": "keccak-proving",
+        "returned_points": "0",
+        "total_award_budgets": "39500",
+        "total_awarded": "39380",
+        "total_impact_points": "2240",
+        "total_initial_points": "37140",
+        "total_note_points": "8400",
+        "total_reserved_points": "120",
+        "total_returned_points": "3860",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "300",
       "impactReserve": "0",
       "reserveReturned": "0",
       "reserveSettled": true,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-229-2b07c1c686c2-702df1d08266",
+        "status": "not-requested"
+      },
       "dependencies": [],
       "report": "reports/pr-229-2b07c1c686c2-702df1d08266.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47703882272",
-      "updatedAt": "2026-12-06T22:55:45.541Z",
+      "updatedAt": "2026-12-06T22:55:51.633Z",
       "commentId": 7465241925,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-86-9fe67aab1207-c790e9445978",

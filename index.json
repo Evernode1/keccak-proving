@@ -20,13 +20,29 @@
       "impactReserve": "120",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-154-24aef591bd51-01a1474f02e2",
+        "status": "provisional",
+        "budget": 120,
+        "band_points": 40,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-93-892cb0a1f09e-e5349db7dc6b",
+            "points": "80",
+            "reason": "Substantive reuse beyond routine infrastructure: the downstream proof lifts the odd-factor encoder and decoder to polynomial maps and applies the earlier artifact's sharp field obstruction. At b+1 channels it requires 2b+2 ≤ 2b+1, supplying the contradiction needed for the odd-factor capacity bound. The elementary dimension bound permits this boundary case and therefore cannot replace the reused result. The downstream proof also adapts its critical-column kernel-lifting argument to a cancellable anchor in a product algebra. These are complementary uses of one contribution, not separate awards."
+          }
+        ],
+        "reason": "Award two bands (80 points) from the existing 120-point reserve. The evidence establishes a mathematically consequential dependency in the mixed-factor extension, rather than citation-only use or routine infrastructure. No artificial splitting, circular attribution, or duplicate allocation is demonstrated. This single extension does not establish the unusually strong impact required for band3. The remaining 40 reserve points return to the downstream contributor; the existing 480-point upfront payout remains unchanged, with no extra issuance or recursive propagation."
+      },
       "dependencies": [
         "pr-93-892cb0a1f09e-e5349db7dc6b"
       ],
       "report": "reports/pr-154-24aef591bd51-01a1474f02e2.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47682738624",
-      "updatedAt": "2026-12-06T19:08:19.838Z",
+      "updatedAt": "2026-12-06T19:08:24.804Z",
       "commentId": 7461284856,
       "needsResume": true
     },

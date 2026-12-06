@@ -15,18 +15,38 @@
       "title": "Three Keccak rounds need at least 1,697 AND gates",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "300",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "300",
+        "problem": "keccak-proving",
+        "returned_points": "0",
+        "total_award_budgets": "40500",
+        "total_awarded": "40380",
+        "total_impact_points": "2266",
+        "total_initial_points": "38114",
+        "total_note_points": "9000",
+        "total_reserved_points": "120",
+        "total_returned_points": "3914",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "300",
       "impactReserve": "0",
       "reserveReturned": "0",
       "reserveSettled": true,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-84-b3a5848ce020-cbdc6b7544f3",
+        "status": "not-requested"
+      },
       "dependencies": [],
       "report": "reports/pr-84-b3a5848ce020-cbdc6b7544f3.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47713234754",
-      "updatedAt": "2026-12-06T23:46:57.159Z",
+      "updatedAt": "2026-12-06T23:47:03.667Z",
       "commentId": 7439124174,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-45-e42e64fd6012-3028089c2183",

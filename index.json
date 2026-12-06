@@ -15,6 +15,23 @@
       "title": "Prove the sharp uniform lower bound 5k ≤ 3d+7 from 29 channels",
       "status": "credited",
       "points": "348",
+      "walletTotalPoints": {
+        "impact_points": "184",
+        "initial_points": "3290",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "3474",
+        "problem": "keccak-proving",
+        "returned_points": "270",
+        "total_award_budgets": "37800",
+        "total_awarded": "37680",
+        "total_impact_points": "2094",
+        "total_initial_points": "35586",
+        "total_note_points": "7800",
+        "total_reserved_points": "120",
+        "total_returned_points": "3786",
+        "transferable": false
+      },
       "awardBudget": "400",
       "initialPaid": "320",
       "impactReserve": "80",
@@ -42,9 +59,9 @@
       ],
       "report": "reports/pr-203-10658d977467-62f2b67dec2e.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47687267488",
-      "updatedAt": "2026-12-06T20:54:47.646Z",
+      "updatedAt": "2026-12-06T20:54:53.829Z",
       "commentId": 7462773878,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-201-b0d9c9985c3b-5792d33ea537",

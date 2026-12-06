@@ -20,13 +20,29 @@
       "impactReserve": "80",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-189-99f7f2c28516-cc412733ea7c",
+        "status": "provisional",
+        "budget": 80,
+        "band_points": 26,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-138-d84b4a30ace4-15c9af301952",
+            "points": "52",
+            "reason": "Substantive reuse: pr-189's Kg.next_claim_true directly invokes and applies Gkr.gkr_layer clause 2, with verified proof-body use establishing the bridge via along_val, scatter and opened lemmas matching pr-138's definitions and transport."
+          }
+        ],
+        "reason": "One band allocated for well-supported substantive mathematical reuse of the layer theorem in the downstream prover formalization."
+      },
       "dependencies": [
         "pr-138-d84b4a30ace4-15c9af301952"
       ],
       "report": "reports/pr-189-99f7f2c28516-cc412733ea7c.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47675524934",
-      "updatedAt": "2026-12-06T17:19:08.113Z",
+      "updatedAt": "2026-12-06T17:19:14.048Z",
       "commentId": 7461083860,
       "needsResume": true
     },

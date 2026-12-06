@@ -20,13 +20,29 @@
       "impactReserve": "100",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-227-b6bc23430ded-10a4815b0e9f",
+        "status": "provisional",
+        "budget": 100,
+        "band_points": 33,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-93-892cb0a1f09e-e5349db7dc6b",
+            "points": "66",
+            "reason": "The downstream proof-body use is verified: the e=1 branch of PrimaryPacking.result directly invokes the pr-93 field obstruction (FieldPacking.result.2) on the same additive recovery maps, and the downstream claim explicitly incorporates this registered exponent-one case into its uniform prime-power statement. This is substantive reuse beyond routine infrastructure: the single-field bound is a genuine component of the settled theorem, and its associativity/distinguished-column argument is the starting point for the new local-ring proof. However, the core novelty of the downstream result (general multiplicity e via residue-rank-one projection and square-zero truncation) is new work, so the reuse is a real but partial mathematical foundation, warranting band2 rather than band3."
+          }
+        ],
+        "reason": "Only one eligible dependency, pr-93, is listed with verified proof-body use. Its single-field obstruction is invoked as the exponent-one case of the downstream uniform prime-power packing bound and supplies the established base case of the induction-free case split, with the associativity argument adapted into the local-ring setting. This is well-supported substantive reuse beyond routine infrastructure, but the marginal downstream contribution is the general-e machinery, so band2 is appropriate. No other eligible IDs exist; the remaining reserve returns to the downstream contributor. No artificial splitting, circular attribution, or citation-only use is present."
+      },
       "dependencies": [
         "pr-93-892cb0a1f09e-e5349db7dc6b"
       ],
       "report": "reports/pr-227-b6bc23430ded-10a4815b0e9f.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47697554130",
-      "updatedAt": "2026-12-06T22:07:32.500Z",
+      "updatedAt": "2026-12-06T22:07:38.039Z",
       "commentId": 7464316961,
       "needsResume": true
     },

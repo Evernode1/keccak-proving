@@ -20,13 +20,29 @@
       "impactReserve": "140",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-200-63611736fd11-fee46250358e",
+        "status": "provisional",
+        "budget": 140,
+        "band_points": 46,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-37-0b738e5c0371-1a95213f1c9f",
+            "points": "92",
+            "reason": "The downstream proof applies the earlier general inequality 3k <= 2d+3 through lowerLP to establish all five lower bounds. At k=10 it proves d>=14, converting the independently constructed width-14 packing into the exact optimum d*(10)=14. This is substantive mathematical reuse beyond definitions or routine infrastructure. The five specializations constitute one reused contribution, not five separate impacts. Band3 is not justified because the explicit upper-bound constructions are proved independently and no unusually broad or transformative impact is demonstrated."
+          }
+        ],
+        "reason": "Award two bands, totaling 92 points from the existing 140-point reserve. The evidence shows a genuine earlier lower-bound theorem supporting a distinct later construction and exactness result, without demonstrated circular attribution or artificial splitting. No separate award is made for definitions, imports, citations, or repeated applications of the same inequality. The remaining 48 points return to the downstream contributor; the 560-point upfront payout remains unchanged. No extra points or recursive propagation are authorized."
+      },
       "dependencies": [
         "pr-37-0b738e5c0371-1a95213f1c9f"
       ],
       "report": "reports/pr-200-63611736fd11-fee46250358e.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47682688429",
-      "updatedAt": "2026-12-06T18:33:04.178Z",
+      "updatedAt": "2026-12-06T18:33:09.438Z",
       "commentId": 7462079546,
       "needsResume": true
     },

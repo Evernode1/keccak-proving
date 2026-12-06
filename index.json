@@ -15,13 +15,30 @@
       "title": "Silent (7,11) places exist: the exact degree-11 silent catalog for pr-34 linked CRT, 2k-12 stays optimal",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "keccak-proving",
+        "returned_points": "0",
+        "total_award_budgets": "37400",
+        "total_awarded": "37280",
+        "total_impact_points": "2042",
+        "total_initial_points": "35238",
+        "total_note_points": "7800",
+        "total_reserved_points": "120",
+        "total_returned_points": "3758",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-137-15c41f1817b4-debf67fa3722.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47686628141",
-      "updatedAt": "2026-12-06T20:08:03.175Z",
+      "updatedAt": "2026-12-06T20:08:07.964Z",
       "commentId": 7462679744,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-220-97ff6502c42c-d33c5a049ebd",

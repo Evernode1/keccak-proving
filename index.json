@@ -15,12 +15,32 @@
       "title": "Exact arity 5 for every irreducible decic: the (5,10) places with witnesses, with independent confirmation of the degree 9-10 catalog",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "300",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "300",
+        "problem": "keccak-proving",
+        "returned_points": "0",
+        "total_award_budgets": "39200",
+        "total_awarded": "39080",
+        "total_impact_points": "2240",
+        "total_initial_points": "36840",
+        "total_note_points": "8100",
+        "total_reserved_points": "120",
+        "total_returned_points": "3860",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "300",
       "impactReserve": "0",
       "reserveReturned": "0",
       "reserveSettled": true,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-86-9fe67aab1207-c790e9445978",
+        "status": "not-requested"
+      },
       "dependencies": [
         "pr-34-d5012d393e53-f3a8c1925953",
         "pr-50-fc033de57c93-bc68972a519e",
@@ -29,9 +49,9 @@
       ],
       "report": "reports/pr-86-9fe67aab1207-c790e9445978.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47702978240",
-      "updatedAt": "2026-12-06T22:41:47.895Z",
+      "updatedAt": "2026-12-06T22:41:55.301Z",
       "commentId": 7465114091,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-224-49a710bf7568-11bdb507ef63",

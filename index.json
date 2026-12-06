@@ -20,13 +20,29 @@
       "impactReserve": "80",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-203-10658d977467-62f2b67dec2e",
+        "status": "provisional",
+        "budget": 80,
+        "band_points": 26,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-129-56371adc8fd2-6d695864dc4c",
+            "points": "52",
+            "reason": "Substantive reuse extends beyond importing the earlier width bound. The downstream proof applies density_with_slack to obtain tight-divisor density, uses weight_sum and space_join in its intersection budget, and applies first_cut to bound the maximum tight divisor's weight by 40 and cost by 24. These are concrete inputs to the eleven-place count and exclusion of Pack 31 49. Replacing this integrated quotient-encoder and divisor machinery would require substantial mathematical reconstruction. This award recognizes demonstrated reuse, not discovery of the previously known width inequality or a second award for the earlier numerical exclusion."
+          }
+        ],
+        "reason": "Award two bands, totaling 52 points from the existing 80-point reserve. The evidence supports nonroutine mathematical reuse without circular dependence or artificial splitting; the earlier and downstream results have distinct mathematical conclusions. Band3 is not warranted: the downstream contribution supplies the new weighted count and quintic-cover argument, and the demonstrated impact remains specific to this packing-width proof. The remaining 28 reserve points return to the downstream contributor. The upfront payout remains unchanged, with no extra issuance or recursive propagation."
+      },
       "dependencies": [
         "pr-129-56371adc8fd2-6d695864dc4c"
       ],
       "report": "reports/pr-203-10658d977467-62f2b67dec2e.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47687267488",
-      "updatedAt": "2026-12-06T20:51:03.811Z",
+      "updatedAt": "2026-12-06T20:51:10.886Z",
       "commentId": 7462773878,
       "needsResume": true
     },

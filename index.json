@@ -13,13 +13,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Strip square factors from binary polynomial product packings",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-93-892cb0a1f09e-e5349db7dc6b"
+      ],
       "report": "reports/pr-225-d6c2bd482c65-5edc87af6fa1.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47688851364",
-      "updatedAt": "2026-12-06T21:05:29.193Z",
+      "updatedAt": "2026-12-06T21:05:33.973Z",
       "commentId": 7462996883,
       "needsResume": true
     },

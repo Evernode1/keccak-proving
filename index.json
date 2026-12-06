@@ -13,13 +13,18 @@
       "evidenceKind": "research-note",
       "verification": "not-formal",
       "title": "Exact arity 5 for every irreducible decic: the (5,10) places with witnesses, with independent confirmation of the degree 9-10 catalog",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-34-d5012d393e53-f3a8c1925953",
+        "pr-50-fc033de57c93-bc68972a519e",
+        "pr-49-d9596e6f68b4-94676f5ceb8d",
+        "pr-37-0b738e5c0371-1a95213f1c9f"
+      ],
       "report": "reports/pr-86-9fe67aab1207-c790e9445978.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47702978240",
-      "updatedAt": "2026-12-06T22:31:08.841Z",
+      "updatedAt": "2026-12-06T22:31:14.807Z",
       "commentId": 7465114091,
       "needsResume": true
     },

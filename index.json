@@ -20,13 +20,29 @@
       "impactReserve": "120",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-225-d6c2bd482c65-5edc87af6fa1",
+        "status": "provisional",
+        "budget": 120,
+        "band_points": 40,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-93-892cb0a1f09e-e5349db7dc6b",
+            "points": "80",
+            "reason": "The downstream proof body of pr-225-d6c2bd482c65-5edc87af6fa1 invokes FieldPacking.result.2 (the 2k ≤ deg g bound for irreducible moduli with k ≥ 4) directly inside its 'result' theorem: after the square-factor descent produces a residual packing modulo the irreducible h, PR 93's bound is applied to derive the asserted total degree bound 2k ≤ deg(g²h) for the irreducible-factor corollary. This is verified proof-body use (verified_dependencies lists proof_body_use: true), not a mere citation or import. The use is substantive and non-redundant: the descent alone yields only the residual packing, and the degree bound for the irreducible case is supplied by PR 93's theorem; the downstream result explicitly extends PR 93's obstruction from a single irreducible to an irreducible times an arbitrary square, so the earlier artifact is a genuine mathematical component of the new theorem's strongest corollary. It is not merely replaceable routine infrastructure: re-deriving the 2k ≤ deg g bound would require reproducing PR 93's full kernel-injection and associativity argument. However, the descent machinery and the perfect-square case of the downstream result do not depend on it, so the impact, while well-supported and substantive, is confined to one corollary branch — band 2, not band 3."
+          }
+        ],
+        "reason": "Only one eligible dependency, pr-93-892cb0a1f09e-e5349db7dc6b, has verified proof-body use in the downstream result pr-225-d6c2bd482c65-5edc87af6fa1. Its FieldPacking.result.2 is applied to the reduced encoder/decoder after the square-factor descent to establish the irreducible-case degree bound, a substantive and non-replaceable reuse that directly enables the downstream theorem's field corollary. This earns band 2 (40 points). The remaining reserve (80 points) is returned to the downstream contributor, as no other eligible artifacts show evidence of substantive use and the reserve should not be spent merely because it exists."
+      },
       "dependencies": [
         "pr-93-892cb0a1f09e-e5349db7dc6b"
       ],
       "report": "reports/pr-225-d6c2bd482c65-5edc87af6fa1.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47688851364",
-      "updatedAt": "2026-12-06T21:17:08.576Z",
+      "updatedAt": "2026-12-06T21:17:13.902Z",
       "commentId": 7462996883,
       "needsResume": true
     },

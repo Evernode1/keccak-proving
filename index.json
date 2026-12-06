@@ -15,6 +15,23 @@
       "title": "leanVM's Keccak GKR prover, the packs: embed_run embeds each position's 16-bit chunk, and row_positions bijects (row, slice, column) to the 1600 positions",
       "status": "credited",
       "points": "400",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1000",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "1000",
+        "problem": "keccak-proving",
+        "returned_points": "140",
+        "total_award_budgets": "34600",
+        "total_awarded": "34480",
+        "total_impact_points": "1818",
+        "total_initial_points": "32662",
+        "total_note_points": "7500",
+        "total_reserved_points": "120",
+        "total_returned_points": "3482",
+        "transferable": false
+      },
       "awardBudget": "400",
       "initialPaid": "320",
       "impactReserve": "80",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-191-f549021b12c6-bb63f10c1f47.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47672659412",
-      "updatedAt": "2026-12-06T16:53:25.541Z",
+      "updatedAt": "2026-12-06T16:53:31.907Z",
       "commentId": 7460673145,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-182-40ca0cfb5542-8c8f91985614",

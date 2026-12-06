@@ -15,6 +15,23 @@
       "title": "Bound binary recovery jointly across even- and odd-degree CRT factors",
       "status": "credited",
       "points": "520",
+      "walletTotalPoints": {
+        "impact_points": "132",
+        "initial_points": "2942",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "3074",
+        "problem": "keccak-proving",
+        "returned_points": "242",
+        "total_award_budgets": "36300",
+        "total_awarded": "36180",
+        "total_impact_points": "2042",
+        "total_initial_points": "34138",
+        "total_note_points": "7500",
+        "total_reserved_points": "120",
+        "total_returned_points": "3598",
+        "transferable": false
+      },
       "awardBudget": "600",
       "initialPaid": "480",
       "impactReserve": "120",
@@ -42,9 +59,9 @@
       ],
       "report": "reports/pr-154-24aef591bd51-01a1474f02e2.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47682738624",
-      "updatedAt": "2026-12-06T19:13:43.346Z",
+      "updatedAt": "2026-12-06T19:13:49.240Z",
       "commentId": 7461284856,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-200-63611736fd11-fee46250358e",

@@ -15,6 +15,23 @@
       "title": "leanVM's Keccak GKR prover, the next claim: next_weights' loop and prove_positions' t give pr-138's true claim on the round input",
       "status": "credited",
       "points": "348",
+      "walletTotalPoints": {
+        "impact_points": "40",
+        "initial_points": "2708",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "2748",
+        "problem": "keccak-proving",
+        "returned_points": "468",
+        "total_award_budgets": "35000",
+        "total_awarded": "34880",
+        "total_impact_points": "1870",
+        "total_initial_points": "33010",
+        "total_note_points": "7500",
+        "total_reserved_points": "120",
+        "total_returned_points": "3510",
+        "transferable": false
+      },
       "awardBudget": "400",
       "initialPaid": "320",
       "impactReserve": "80",
@@ -42,9 +59,9 @@
       ],
       "report": "reports/pr-189-99f7f2c28516-cc412733ea7c.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47675524934",
-      "updatedAt": "2026-12-06T17:23:03.355Z",
+      "updatedAt": "2026-12-06T17:23:09.785Z",
       "commentId": 7461083860,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-191-f549021b12c6-bb63f10c1f47",

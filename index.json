@@ -15,6 +15,23 @@
       "title": "Bound binary product packing in every power of a nonlinear irreducible",
       "status": "credited",
       "points": "434",
+      "walletTotalPoints": {
+        "impact_points": "184",
+        "initial_points": "4244",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "4428",
+        "problem": "keccak-proving",
+        "returned_points": "344",
+        "total_award_budgets": "38900",
+        "total_awarded": "38780",
+        "total_impact_points": "2240",
+        "total_initial_points": "36540",
+        "total_note_points": "7800",
+        "total_reserved_points": "120",
+        "total_returned_points": "3860",
+        "transferable": false
+      },
       "awardBudget": "500",
       "initialPaid": "400",
       "impactReserve": "100",
@@ -42,9 +59,9 @@
       ],
       "report": "reports/pr-227-b6bc23430ded-10a4815b0e9f.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47697554130",
-      "updatedAt": "2026-12-06T22:12:44.211Z",
+      "updatedAt": "2026-12-06T22:12:50.398Z",
       "commentId": 7464316961,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-99-5e7eb81c3c90-265c159a9fd6",

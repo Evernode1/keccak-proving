@@ -20,13 +20,29 @@
       "impactReserve": "80",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-201-b0d9c9985c3b-5792d33ea537",
+        "status": "provisional",
+        "budget": 80,
+        "band_points": 26,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-10-aa398be78c2d-f6c115ff234a",
+            "points": "26",
+            "reason": "The downstream proof substantively uses the earlier artifact's pinned state representation, round transformations, rotation indexing and round constants to prove bipolar single-round and full 24-round equivalence. This is meaningful specification infrastructure, not merely an import or citation. However, those components formalize standard Keccak equations and are replaceable by an equivalent reference formalization. The earlier AND-count theorem is only repeated as a separate conjunct; that duplication does not justify additional impact credit or discovery credit."
+          }
+        ],
+        "reason": "Award one band, paying 26 points from the existing 80-point reserve. The demonstrated reuse supports modest infrastructure impact, not a higher band: the earlier circuit-cost construction does not establish the new bipolar encoding or connect the abstract adaptive soundness statement to a concrete protocol. No artificial splitting or circular attribution is needed to explain the credited specification reuse, and repeated baseline claims receive no additional award. The remaining 54 reserve points return to the downstream contributor; the existing 320-point upfront payout remains unchanged, with no extra issuance or recursive propagation."
+      },
       "dependencies": [
         "pr-10-aa398be78c2d-f6c115ff234a"
       ],
       "report": "reports/pr-201-b0d9c9985c3b-5792d33ea537.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47706133222",
-      "updatedAt": "2026-12-06T23:02:48.409Z",
+      "updatedAt": "2026-12-06T23:02:56.242Z",
       "commentId": 7461648372,
       "needsResume": true
     },

@@ -13,15 +13,20 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Bound binary recovery jointly across even- and odd-degree CRT factors",
-      "status": "approved",
-      "points": "0",
+      "status": "credited",
+      "points": "480",
+      "awardBudget": "600",
+      "initialPaid": "480",
+      "impactReserve": "120",
+      "reserveReturned": "0",
+      "reserveSettled": false,
       "impact": null,
       "dependencies": [
         "pr-93-892cb0a1f09e-e5349db7dc6b"
       ],
       "report": "reports/pr-154-24aef591bd51-01a1474f02e2.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47682738624",
-      "updatedAt": "2026-12-06T19:06:07.368Z",
+      "updatedAt": "2026-12-06T19:06:12.221Z",
       "commentId": 7461284856,
       "needsResume": true
     },

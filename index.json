@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact +-1 bipolar Keccak-f[1600] arithmetization over KoalaBear^5 with 120-layer adaptive GKR soundness",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-201-b0d9c9985c3b-5792d33ea537.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47687065586",
-      "updatedAt": "2026-12-06T20:20:29.627Z",
+      "updatedAt": "2026-12-06T20:20:35.375Z",
       "commentId": 7461648372,
       "needsResume": true
     },

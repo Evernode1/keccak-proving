@@ -15,20 +15,40 @@
       "title": "A batching rank argument for shared circuits computing full Keccak permutations",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "300",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "300",
+        "problem": "keccak-proving",
+        "returned_points": "0",
+        "total_award_budgets": "40200",
+        "total_awarded": "40080",
+        "total_impact_points": "2266",
+        "total_initial_points": "37814",
+        "total_note_points": "8700",
+        "total_reserved_points": "120",
+        "total_returned_points": "3914",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "300",
       "impactReserve": "0",
       "reserveReturned": "0",
       "reserveSettled": true,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-45-e42e64fd6012-3028089c2183",
+        "status": "not-requested"
+      },
       "dependencies": [
         "pr-19-f80dc2b950c2-d6c4de0693d7"
       ],
       "report": "reports/pr-45-e42e64fd6012-3028089c2183.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47713231608",
-      "updatedAt": "2026-12-06T23:35:25.418Z",
+      "updatedAt": "2026-12-06T23:35:31.685Z",
       "commentId": 7437863369,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-82-4716313d36e8-662b05ee96f3",

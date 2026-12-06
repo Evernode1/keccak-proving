@@ -13,15 +13,20 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact optimal width d*(10) = 14 for binary linear packing, with sharp brackets at 9, 11, 13 and 14 channels",
-      "status": "approved",
-      "points": "0",
+      "status": "credited",
+      "points": "560",
+      "awardBudget": "700",
+      "initialPaid": "560",
+      "impactReserve": "140",
+      "reserveReturned": "0",
+      "reserveSettled": false,
       "impact": null,
       "dependencies": [
         "pr-37-0b738e5c0371-1a95213f1c9f"
       ],
       "report": "reports/pr-200-63611736fd11-fee46250358e.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47682688429",
-      "updatedAt": "2026-12-06T18:29:44.890Z",
+      "updatedAt": "2026-12-06T18:29:49.879Z",
       "commentId": 7462079546,
       "needsResume": true
     },

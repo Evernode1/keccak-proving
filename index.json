@@ -13,15 +13,16 @@
       "evidenceKind": "research-note",
       "verification": "not-formal",
       "title": "Tight padded-batch overhead bounds and optimal power-of-two partitioning for 24-round Keccak-f[1600]",
-      "status": "registration-pending",
+      "status": "rejected",
+      "reason": "statement or artifact already reserved credited or historical",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-198-88047784bc79-8a7693bfc293.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47733523017",
-      "updatedAt": "2026-12-07T03:06:14.556Z",
+      "updatedAt": "2026-12-07T03:06:18.651Z",
       "commentId": 7469509740,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-204-6a156b63a9c6-06f429a48982",

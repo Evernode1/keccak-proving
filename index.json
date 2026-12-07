@@ -15,15 +15,32 @@
       "title": "leanVM's Keccak GKR prover, soundness of the next claim: with a wrong t, next_weights' claim holds for at most two beta (pr-142)",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "40",
+        "initial_points": "2988",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "3028",
+        "problem": "keccak-proving",
+        "returned_points": "508",
+        "total_award_budgets": "41800",
+        "total_awarded": "41680",
+        "total_impact_points": "2286",
+        "total_initial_points": "39394",
+        "total_note_points": "9300",
+        "total_reserved_points": "120",
+        "total_returned_points": "4094",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [
         "pr-142-06dad4831ab2-d06efdbd1c63"
       ],
       "report": "reports/pr-190-b00929ad1d06-3608cfb3d033.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47732291204",
-      "updatedAt": "2026-12-07T02:15:06.424Z",
+      "updatedAt": "2026-12-07T02:15:11.845Z",
       "commentId": 7469352424,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-66-2c9c775b13c3-6d8c1f808106",

@@ -13,7 +13,7 @@
       "evidenceKind": "research-note",
       "verification": "not-formal",
       "title": "Audit: the exact stopping points of pr-123 and pr-125",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -24,7 +24,7 @@
       ],
       "report": "reports/pr-208-5b7f2070ea7a-62ec8a5aefd5.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47716094002",
-      "updatedAt": "2026-12-07T00:24:42.717Z",
+      "updatedAt": "2026-12-07T00:24:48.478Z",
       "commentId": 7466990359,
       "needsResume": true
     },

@@ -13,15 +13,20 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "A fixed middle lane detects a wrong padded replay on a consumed row",
-      "status": "approved",
-      "points": "0",
+      "status": "credited",
+      "points": "400",
+      "awardBudget": "500",
+      "initialPaid": "400",
+      "impactReserve": "100",
+      "reserveReturned": "0",
+      "reserveSettled": false,
       "impact": null,
       "dependencies": [
         "pr-31-cee380325adb-e2341f1cebae"
       ],
       "report": "reports/pr-242-4b0c1bb9cd4c-e623c0aed2b8.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47756100429",
-      "updatedAt": "2026-12-07T06:11:08.667Z",
+      "updatedAt": "2026-12-07T06:11:13.829Z",
       "commentId": 7472711027,
       "needsResume": true
     },

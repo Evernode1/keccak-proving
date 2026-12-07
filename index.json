@@ -15,6 +15,23 @@
       "title": "Machine-checked tightness of 2k-12 at k=32: the (0,20) linked-CRT obstruction",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "600",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "600",
+        "problem": "keccak-proving",
+        "returned_points": "60",
+        "total_award_budgets": "41200",
+        "total_awarded": "41080",
+        "total_impact_points": "2266",
+        "total_initial_points": "38814",
+        "total_note_points": "9000",
+        "total_reserved_points": "120",
+        "total_returned_points": "4054",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "240",
       "impactReserve": "60",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-233-3432146300f9-adb98f5c7881.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47718222931",
-      "updatedAt": "2026-12-07T00:52:16.581Z",
+      "updatedAt": "2026-12-07T00:52:23.262Z",
       "commentId": 7467304706,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-82-4716313d36e8-662b05ee96f3",

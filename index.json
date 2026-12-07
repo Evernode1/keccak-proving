@@ -15,6 +15,23 @@
       "title": "Single-round sumcheck soundness: the exact Schwartz-Zippel error d/|S| for one round (first entry of the Ladder 4 round-by-round ledger)",
       "status": "credited",
       "points": "400",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "400",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "400",
+        "problem": "keccak-proving",
+        "returned_points": "80",
+        "total_award_budgets": "40900",
+        "total_awarded": "40780",
+        "total_impact_points": "2266",
+        "total_initial_points": "38514",
+        "total_note_points": "9000",
+        "total_reserved_points": "120",
+        "total_returned_points": "3994",
+        "transferable": false
+      },
       "awardBudget": "400",
       "initialPaid": "320",
       "impactReserve": "80",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-88-06ecc1b9e3ad-4dbda1379290.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47713237828",
-      "updatedAt": "2026-12-07T00:02:51.949Z",
+      "updatedAt": "2026-12-07T00:02:56.628Z",
       "commentId": 7439783211,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-84-b3a5848ce020-cbdc6b7544f3",

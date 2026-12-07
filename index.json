@@ -15,6 +15,23 @@
       "title": "A single binary field multiplication needs degree at least 2k+1 to pack k ≥ 6 bit products",
       "status": "credited",
       "points": "600",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "600",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "600",
+        "problem": "keccak-proving",
+        "returned_points": "120",
+        "total_award_budgets": "43900",
+        "total_awarded": "43780",
+        "total_impact_points": "2286",
+        "total_initial_points": "41494",
+        "total_note_points": "9600",
+        "total_reserved_points": "120",
+        "total_returned_points": "4454",
+        "transferable": false
+      },
       "awardBudget": "600",
       "initialPaid": "480",
       "impactReserve": "120",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-204-6a156b63a9c6-06f429a48982.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47739079271",
-      "updatedAt": "2026-12-07T04:53:45.117Z",
+      "updatedAt": "2026-12-07T04:53:51.691Z",
       "commentId": 7469444198,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-239-15c60de1b07f-d5b8a0c93770",

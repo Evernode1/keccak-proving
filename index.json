@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "Soundness of the ten compressed opening rounds for fixed 64-slice multilinear tables",
       "status": "credited",
-      "points": "240",
+      "points": "280",
       "walletTotalPoints": {
         "impact_points": "1651",
         "initial_points": "11597",
@@ -35,15 +35,15 @@
       "awardBudget": "300",
       "initialPaid": "240",
       "impactReserve": "60",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "40",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-237-da3fe557ee35-8dd226e3ef8e",
-        "status": "provisional",
+        "status": "settled",
         "budget": 60,
         "band_points": 20,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "20",
+        "returned_points": "40",
         "allocations": [
           {
             "band": 1,
@@ -59,7 +59,7 @@
       ],
       "report": "reports/pr-237-da3fe557ee35-8dd226e3ef8e.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47749892381",
-      "updatedAt": "2026-12-07T05:46:03.505Z",
+      "updatedAt": "2026-12-07T05:46:09.786Z",
       "commentId": 7469414231,
       "needsResume": true
     },

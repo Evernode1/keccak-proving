@@ -13,7 +13,7 @@
       "evidenceKind": "research-note",
       "verification": "not-formal",
       "title": "The degree-eight method behind pr-44's 1,606 bound is sharp at six gates, and pr-53 does not touch it",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -24,7 +24,7 @@
       ],
       "report": "reports/pr-66-2c9c775b13c3-6d8c1f808106.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47726000753",
-      "updatedAt": "2026-12-07T01:51:18.331Z",
+      "updatedAt": "2026-12-07T01:51:23.251Z",
       "commentId": 7468444928,
       "needsResume": true
     },

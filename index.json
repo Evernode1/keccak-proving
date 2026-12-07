@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Bound shared binary product packing across three odd-degree field lanes",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-232-ecac2f20d27e-8ea8b9cd0f03.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47718810562",
-      "updatedAt": "2026-12-07T01:04:06.978Z",
+      "updatedAt": "2026-12-07T01:04:12.253Z",
       "commentId": 7467389527,
       "needsResume": true
     },

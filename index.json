@@ -15,6 +15,23 @@
       "title": "Full 1,600-bit Keccak chi costs exactly 1,600 AND gates, is explicitly bijective, and bounds 24 rounds at 38,400 ANDs",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "300",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "300",
+        "problem": "keccak-proving",
+        "returned_points": "60",
+        "total_award_budgets": "44200",
+        "total_awarded": "44080",
+        "total_impact_points": "2286",
+        "total_initial_points": "41794",
+        "total_note_points": "9600",
+        "total_reserved_points": "120",
+        "total_returned_points": "4514",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "240",
       "impactReserve": "60",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-188-08d421e8e76a-3ec319b4fc77.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47746588026",
-      "updatedAt": "2026-12-07T05:15:28.938Z",
+      "updatedAt": "2026-12-07T05:15:35.274Z",
       "commentId": 7471375049,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-242-cabd5af96810-397f1764f1c7",

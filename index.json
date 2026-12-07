@@ -20,13 +20,29 @@
       "impactReserve": "60",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-196-64aa97e1daea-78cb14c391ab",
+        "status": "provisional",
+        "budget": 60,
+        "band_points": 20,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-142-06dad4831ab2-d06efdbd1c63",
+            "points": "20",
+            "reason": "The downstream proof applies Tau.tau_step and uses its second and third clauses to obtain explicit exceptional sets bounded by 2D and 2. At D = 23, it carries these sets and their membership guarantees into the grinding inequalities with numerators 46 and 2. This is meaningful mathematical reuse, not merely an import or citation: without these clauses, the downstream arithmetic contract alone would not bound the layer's bad challenges. However, the reused mathematics formalizes the annex's known soundness argument using standard polynomial root counts and is replaceable by rederiving those bounds. It merits modest infrastructure impact, not discovery credit."
+          }
+        ],
+        "reason": "Award one band, paying 20 points from the existing 60-point reserve. The evidence demonstrates useful reuse of an earlier soundness interface in a distinct pinned-parameter grinding calculation, without demonstrating artificial splitting, circular attribution, or a duplicate award. The downstream calculation adds a grind contract but does not establish full-protocol or proof-of-work security; the demonstrated impact does not justify a higher band. The remaining 40 reserve points return to the downstream contributor, the existing 240-point upfront payout remains unchanged, and no additional points or recursive propagation are authorized."
+      },
       "dependencies": [
         "pr-142-06dad4831ab2-d06efdbd1c63"
       ],
       "report": "reports/pr-196-64aa97e1daea-78cb14c391ab.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47724979019",
-      "updatedAt": "2026-12-07T01:30:38.949Z",
+      "updatedAt": "2026-12-07T01:30:44.840Z",
       "commentId": 7468301177,
       "needsResume": true
     },

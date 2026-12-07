@@ -15,15 +15,32 @@
       "title": "Bound shared binary product packing across three odd-degree field lanes",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "184",
+        "initial_points": "4244",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "4428",
+        "problem": "keccak-proving",
+        "returned_points": "344",
+        "total_award_budgets": "41200",
+        "total_awarded": "41080",
+        "total_impact_points": "2266",
+        "total_initial_points": "38814",
+        "total_note_points": "9000",
+        "total_reserved_points": "120",
+        "total_returned_points": "4054",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [
         "pr-93-892cb0a1f09e-e5349db7dc6b"
       ],
       "report": "reports/pr-232-ecac2f20d27e-8ea8b9cd0f03.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47718810562",
-      "updatedAt": "2026-12-07T01:04:23.298Z",
+      "updatedAt": "2026-12-07T01:04:28.975Z",
       "commentId": 7467389527,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-233-3432146300f9-adb98f5c7881",

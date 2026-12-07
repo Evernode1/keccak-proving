@@ -20,13 +20,29 @@
       "impactReserve": "60",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-237-da3fe557ee35-8dd226e3ef8e",
+        "status": "provisional",
+        "budget": 60,
+        "band_points": 20,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-88-06ecc1b9e3ad-4dbda1379290",
+            "points": "20",
+            "reason": "The downstream escape lemma directly instantiates the earlier exact collision bound with degree 2, the transmitted quadratic, the honest prefix polynomial and the full-field challenge set. Its resulting two-root probability estimate is used in the adaptive induction yielding the ten-round 20/|F| bound. This is concrete mathematical reuse, not citation-only use. However, the earlier result packages classical polynomial root counting and can readily be replaced using standard library root bounds, so it merits modest infrastructure impact rather than discovery or higher-band credit."
+          }
+        ],
+        "reason": "Award one band, paying 20 points from the existing 60-point reserve. The evidence establishes useful reuse of a single earlier artifact, with no demonstrated artificial splitting, circular attribution or duplicated allocation. Repeated application through the adaptive argument does not create additional awards. The downstream fixed-table construction and terminal-opening integration do not establish unusually strong impact for the replaceable collision-bound infrastructure. Leave the remaining two bands unallocated: 40 reserve points return to the downstream contributor, whose existing 240-point upfront payout remains unchanged. Total payout remains within the fixed 300-point budget, with no recursive propagation."
+      },
       "dependencies": [
         "pr-88-06ecc1b9e3ad-4dbda1379290"
       ],
       "report": "reports/pr-237-da3fe557ee35-8dd226e3ef8e.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47748451791",
-      "updatedAt": "2026-12-07T05:25:48.915Z",
+      "updatedAt": "2026-12-07T05:25:55.102Z",
       "commentId": 7469414231,
       "needsResume": true
     },

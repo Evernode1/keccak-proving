@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM's Keccak GKR prover, the table after the skip: fill's PackFold rows are the skip-folded packs and its values open step 3",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -23,7 +23,7 @@
       ],
       "report": "reports/pr-193-5e21f1b09ff7-ff2a4f15ef42.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47761666489",
-      "updatedAt": "2026-12-07T06:33:32.206Z",
+      "updatedAt": "2026-12-07T06:33:37.794Z",
       "commentId": 7473514003,
       "needsResume": true
     },

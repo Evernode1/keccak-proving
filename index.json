@@ -15,12 +15,32 @@
       "title": "The degree-eight method behind pr-44's 1,606 bound is sharp at six gates, and pr-53 does not touch it",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "300",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "300",
+        "problem": "keccak-proving",
+        "returned_points": "0",
+        "total_award_budgets": "41800",
+        "total_awarded": "41680",
+        "total_impact_points": "2286",
+        "total_initial_points": "39394",
+        "total_note_points": "9300",
+        "total_reserved_points": "120",
+        "total_returned_points": "4094",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "300",
       "impactReserve": "0",
       "reserveReturned": "0",
       "reserveSettled": true,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-66-2c9c775b13c3-6d8c1f808106",
+        "status": "not-requested"
+      },
       "dependencies": [
         "pr-44-f000c7401e14-26adf572ef74",
         "pr-19-f80dc2b950c2-d6c4de0693d7",
@@ -29,9 +49,9 @@
       ],
       "report": "reports/pr-66-2c9c775b13c3-6d8c1f808106.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47726000753",
-      "updatedAt": "2026-12-07T01:57:52.770Z",
+      "updatedAt": "2026-12-07T01:57:58.846Z",
       "commentId": 7468444928,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-196-64aa97e1daea-78cb14c391ab",

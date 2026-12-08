@@ -1,0 +1,12 @@
+{
+  "dependencies": [],
+  "imports": [
+    "Mathlib.LinearAlgebra.Matrix.Determinant.Basic",
+    "Mathlib.Data.ZMod.Basic",
+    "Mathlib.Data.Fin.VecNotation",
+    "Mathlib.Algebra.Field.ZMod"
+  ],
+  "source": "namespace Twoblock258Probe\n\n/-- Checker probe: a 4x4 ANF-coefficient rank certificate for the enrolled\nTwoblock-258 statement (`keccak256_twoblock_xor_and_circuit_ge_258`,\nstatement_hash 13a4d4f5980ff4726d923675b887da226aa418cf3a9579bfd8fc6eb4d7e3442d).\n\nThe matrix below is a submatrix of the real ANF-coefficient matrix of the\ntwo-block keccak256 digest in the credited pr-81 setup (first block zero;\nsecond block lane-0 low 13 bits variable, lane 1 = 2, real pad10*1 padding):\nrows are digest bits 0, 1, 2, 5 and columns are the weight-8 monomial masks\n255, 383, 447, 479. The coefficients were computed offline from keccak256\nevaluations on all 8192 assignments; the full 256 x 1600 coefficient matrix\nat the first 1,600 weight-8-or-more masks has rank 256, independently\nreproduced from the credited pr-81 research note.\n\nThe probe tests only whether the hosted Policy v7 6-checker, in particular\nthe nanoda stage, accepts a small GF(2) rank-certificate proof of exactly\nthe shape the full Twoblock-258 formalization needs. It establishes no new\nresult and claims no milestone. -/\ntheorem twoblock258_probe_rank :\n    LinearIndependent (ZMod 2)\n      (Matrix.of ![![1, 1, 1, 1],\n                  ![0, 1, 0, 0],\n                  ![1, 0, 0, 1],\n                  ![0, 1, 0, 1]] : Matrix (Fin 4) (Fin 4) (ZMod 2)).row := by\n  have : Fact (Nat.Prime 2) := ⟨Nat.prime_two⟩\n  apply Matrix.linearIndependent_rows_of_det_ne_zero\n  decide\n\nend Twoblock258Probe\n",
+  "theorem": "Twoblock258Probe.twoblock258_probe_rank",
+  "version": 2
+}

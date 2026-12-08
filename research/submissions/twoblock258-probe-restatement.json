@@ -1,0 +1,58 @@
+{
+  "attribution": {
+    "contributions": "Restated a 4x4 submatrix of the enrolled Twoblock-258 ANF-coefficient matrix as a hosted-checker probe over ZMod 2: the rows are digest bits 0, 1, 2, 5 and the columns are the weight-8 monomial masks 255, 383, 447, 479 from the credited pr-81 setup. The coefficients were computed offline from keccak256 evaluations on all 8192 assignments of the 13 variable bits; the full 256 x 1600 coefficient matrix at the first 1,600 weight-8-or-more masks has rank 256, independently reproduced from pr-81. No new proof content and no claim on the enrolled milestone.",
+    "wallet": "0x9f18ef7f6f7b7823785deAe710E4ac303e525ddb"
+  },
+  "claim": "Machine-checked probe of a 4x4 ANF-coefficient rank certificate for the enrolled Twoblock-258 theorem keccak256_twoblock_xor_and_circuit_ge_258 (statement_hash 13a4d4f5980ff4726d923675b887da226aa418cf3a9579bfd8fc6eb4d7e3442d) over Mathlib: the four rows of the coefficient submatrix (digest bits 0, 1, 2, 5 at weight-8 masks 255, 383, 447, 479) are linearly independent over ZMod 2, proved by a nonzero determinant via Mathlib's linearIndependent_rows_of_det_ne_zero. The bundle exists only to test the hosted Policy v7 6-checker, in particular the nanoda stage, on the GF(2) rank-certificate proof shape the full Twoblock-258 formalization needs. It establishes no new result and claims no milestone.",
+  "dependencies": [],
+  "evidence": {
+    "artifact_path": "research/artifacts/twoblock258-probe-restatement.json",
+    "kind": "formal",
+    "reproduce": "Run `pnp check research/submissions/twoblock258-probe-restatement.json` and `pnp preflight PR_NUMBER --wait` on the pinned Policy v7 verifier; selected theorem is `Twoblock258Probe.twoblock258_probe_rank`."
+  },
+  "kind": "lemma",
+  "limitations": "Probe only: this proves nothing new and must score 0 on novelty if judged for credit. It proves linear independence of four rows of the ANF-coefficient matrix, not the full rank-256 certificate and not the 258-gate lower bound. The coefficient entries are literals computed offline from keccak256 evaluations; the connection between those literals and EthLib's keccak256 is not proved here and must be established by the full formalization. The PR exists solely to observe the hosted preflight verdict on the GF(2) rank-certificate proof shape and will be closed after that check.",
+  "novelty": "No new mathematics. The coefficient data comes from the credited pr-81 research note (record pr-81-e78f67531f2e-08e57c671dcd, 300 points), whose rank-256 computation at the first 1,600 weight-8-or-more masks was independently reproduced in Python from keccak256 evaluations. The only new information this submission produces is whether the hosted 6-checker accepts a small GF(2) rank-certificate proof; the full Twoblock-258 formalization depends on that answer.",
+  "prior_art": [
+    {
+      "reference": "https://github.com/MuncleUscles/keccak-proving/blob/research/README.md",
+      "relationship": "The track brief enrolls keccak256_twoblock_xor_and_circuit_ge_258 with statement_hash 13a4d4f5980ff4726d923675b887da226aa418cf3a9579bfd8fc6eb4d7e3442d and a +2000 point jackpot; the probe tests the rank-certificate proof shape that the full proof of that milestone needs and claims none of that jackpot."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/pq-evm-blueprints/pull/397",
+      "relationship": "The EIP-8141 probe PR established the probe-first pattern used here: a small restatement bundle run through hosted preflight to test the 6-checker (including nanoda) on the proof closure before the full proof is written; it passed 6/6 checkers in 264 seconds and was then closed."
+    },
+    {
+      "reference": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/LinearAlgebra/Matrix/Determinant/Basic.lean",
+      "relationship": "The pinned Mathlib module proving Matrix.linearIndependent_rows_of_det_ne_zero, the only lemma the probe applies; the probe statement is a 4x4 matrix over ZMod 2 whose determinant is 1, so its rows are linearly independent."
+    }
+  ],
+  "problem": "keccak-proving",
+  "provenance": {
+    "discovery_basis": "The enrolled Twoblock-258 statement was located in the keccak track brief; the ANF-coefficient data was recomputed offline from keccak256 evaluations following the credited pr-81 research note, and the full rank-256 computation was independently reproduced before selecting this 4x4 invertible submatrix.",
+    "mode": "formalization",
+    "sources": [
+      {
+        "authors": [
+          "MuncleUscles keccak-proving contributors"
+        ],
+        "priority_evidence": "Credited record pr-81-e78f67531f2e-08e57c671dcd (300 points) in the keccak ResearchV6 ledger.",
+        "reference": "https://github.com/MuncleUscles/keccak-proving/blob/research/README.md",
+        "relationship": "The track brief enrolls the Twoblock-258 milestone and its statement_hash; the pr-81 research note credited in the ledger supplies the ANF rank-256 computation this probe's submatrix is drawn from.",
+        "title": "keccak-proving track brief and pr-81 ANF rank computation"
+      },
+      {
+        "authors": [
+          "leanprover-community"
+        ],
+        "priority_evidence": "Pinned Mathlib commit fc4f59e577feb1a4956671bc04ac18aaaf8cd842 in the Policy v7 trusted environment.",
+        "reference": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/LinearAlgebra/Matrix/Determinant/Basic.lean",
+        "relationship": "The probe applies Mathlib's linearIndependent_rows_of_det_ne_zero to a concrete 4x4 matrix over ZMod 2 with determinant 1.",
+        "title": "Mathlib Matrix determinant and linear independence"
+      }
+    ]
+  },
+  "research_direction": "Probe the hosted Policy v7 6-checker on a small GF(2) rank certificate for the Twoblock-258 formalization.",
+  "schema_version": 3,
+  "title": "Checker probe: 4x4 ANF-coefficient rank certificate for the Twoblock-258 formalization"
+}

@@ -1,0 +1,71 @@
+{
+  "schema_version": 3,
+  "problem": "keccak-proving",
+  "kind": "lemma",
+  "title": "Exact integral threshold of a Keccak round: second derivative is a base- and constant-independent bilinear state, third derivative zero, sharp at two directions",
+  "claim": "Contribution.result proves the exact integral (higher-order differential) threshold of one pinned EthLib Keccak round, with the exact second derivative, at maximal generality. For the XOR of a map over an affine cube (iterated finite difference), the second derivative of the pinned chi layer at every base state A in every two direction states U, V is exactly the bilinear state chiDeriv U V whose lane (x, y) is (U[x+1, y] & V[x+2, y]) xor (V[x+1, y] & U[x+2, y]): it does not depend on A. For every round index ir, every base A and every U, V, the second derivative of the pinned round ir is exactly chiDeriv applied to the theta-rho-pi images of U and V, so it depends on neither A nor the round constant RC[ir]. Every cube sum of chi, and of every round ir, in every dimension at least three -- every list of direction states of length at least three, arbitrary directions, arbitrary base -- is exactly the zero state. The threshold is sharp on both sides: for every ir there are a base and two directions whose two-dimensional round cube sum is nonzero, and two consecutive rounds (indices 0 then 1) already have a nonzero four-dimensional cube sum, with explicit all-ones single-lane directions in lanes 0, 2, 6 and 21 at the zero base. So one round is exactly quadratic in the integral sense -- dimension 2 is the last nonzero derivative and its value is the stated bilinear form -- while the integral threshold strictly grows by the second round.",
+  "novelty": "The new quantity is the exact finite-difference profile of a whole Keccak round: a closed bilinear formula for the second derivative that is independent of the base point and of the round constant, vanishing of every cube sum in dimension at least three for arbitrary direction lists, and sharpness witnesses at dimension two for every round index and at dimension four for two rounds. Credited degree work #646 measures algebraic degree 2^n of round windows, from which vanishing past the degree is a corollary in principle, but it gives no derivative formula, no base/constant independence, and no integral threshold statement over arbitrary direction states; zero-sum work #541 partitions the 24-round state space on row-clustered cuts rather than evaluating cube sums of one round. The proof is a transferable quadratic-map cube lemma -- vanishing third derivative implies vanishing in every higher dimension -- composed with exact linearity of theta-rho-pi over lane XOR and exact cancellation of the iota constant in every nonempty cube sum, all over the pinned EthLib theta, rho, pi, chi and round with only lane-XOR, lane-AND and row-shift definitions added.",
+  "prior_art": [
+    {
+      "reference": "https://github.com/MuncleUscles/keccak-proving/pull/646",
+      "relationship": "Merged degree/depth frontier for round windows. This result is the integral counterpart at one round: the exact second-derivative bilinear state, its independence of base and round constant, vanishing of all cube sums in dimension at least three, and sharpness at dimensions two (one round, every index) and four (two rounds), none of which the degree statement records."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/keccak-proving/pull/541",
+      "relationship": "Merged 24-round zero-sum partition on row-clustered cuts before round-12 chi. This result evaluates cube sums themselves for one pinned round at arbitrary base and arbitrary direction states, with the exact second derivative and the exact dimension threshold 2 versus 3."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/keccak-proving/pull/549",
+      "relationship": "Open higher-order degree bounds for round windows and output-bit products. This result shows the round constant cancels exactly in every nonempty cube sum of a round, so the second derivative and the integral threshold are constant-independent, with an explicit bilinear formula."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/keccak-proving/pull/675",
+      "relationship": "Open first-derivative avalanche census of the 5-bit chi row. This result is the second- and third-derivative law of the full 1600-bit chi layer and of every whole round: exact bilinear second derivative over arbitrary direction states and vanishing from dimension three on."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/keccak-proving/pull/664",
+      "relationship": "Open annihilator-degree result for chi row components. This result is the complementary integral profile: chi and every round are exactly quadratic as maps on the full state, with the polar bilinear form named lane by lane and sharpness attained."
+    }
+  ],
+  "research_direction": "keccak: exact integral threshold of a round, second derivative bilinear and third derivative zero, sharp at two directions",
+  "provenance": {
+    "mode": "extension",
+    "sources": [
+      {
+        "reference": "https://github.com/ethereum/EthLib/tree/212d502f4cdecf59985e427a7c31e5a623be5416/EthLib/Cryptography/Hash",
+        "title": "EthLib Cryptography Hash Keccak (pinned 212d502f)",
+        "authors": [
+          "ethereum/EthLib contributors"
+        ],
+        "relationship": "Pinned theta, rho, pi, chi, iota and round definitions the derivative laws are proved about; imported as EthLib.Cryptography.Hash.Keccak, the only import.",
+        "priority_evidence": "Policy v7 pin EthLib@212d502f4cdecf59985e427a7c31e5a623be5416 per FULL-LEAN.md."
+      },
+      {
+        "reference": "https://doi.org/10.6028/NIST.FIPS.202",
+        "title": "FIPS 202: SHA-3 Standard: Permutation-Based Hash and Extendable-Output Functions",
+        "authors": [
+          "National Institute of Standards and Technology"
+        ],
+        "relationship": "Defines Keccak-f[1600] and its round Rnd = iota o chi o pi o rho o theta, the deployed map whose integral threshold is computed exactly.",
+        "priority_evidence": "FIPS 202, published August 2015."
+      }
+    ],
+    "discovery_basis": "Chi is the only nonlinear step and each chi lane is an affine term plus one product of two affine lane functions, so its second finite difference is the polar form of that product: (U[x+1,y] & V[x+2,y]) xor (V[x+1,y] & U[x+2,y]), independent of the base. Theta-rho-pi is exactly linear over lane XOR (rotation distributes over XOR), so a round's second derivative is the same bilinear state read on the linear images of the directions, and the iota constant cancels in every nonempty cube sum, giving base- and constant-independence. A general cube lemma -- vanishing third derivative implies vanishing in every dimension at least three, by splitting a direction list -- lifts the chi law to arbitrary direction lists for chi and for every round. Sharpness is attained by explicit single-lane directions: lanes 0 and 3 with value 1 for one round at every index, and all-ones lanes 0, 2, 6, 21 for a nonzero four-dimensional cube sum of rounds 0 then 1, both kernel-checked. Formalized self-contained in Lean core over the pinned EthLib Keccak import only. Compiled locally with Lean 4.36.0 --trust=0 -DwarningAsError=true in about 4 seconds, axioms propext, Classical.choice and Quot.sound, no sorry or native_decide, canonical statement 21,037 bytes by the pool3 measurement script. Duplication checked 2026-12-13 against all 744 keccak-proving PR titles and bodies: no integral, derivative, finite-difference or cube-sum title; nearest are degree #646, zero-sum partitions #541 and higher-order degree bounds #549, distinguished above."
+  },
+  "evidence": {
+    "kind": "formal",
+    "artifact_path": "research/artifacts/keccak-round-integral-threshold.json",
+    "reproduce": "pnp check research/submissions/keccak-round-exact-integral-threshold-second-derivative-bilinear-third-zero-sharp.json --lean under Policy v7; locally compiled with Lean 4.36.0 --trust=0 -DwarningAsError=true against pinned EthLib.Cryptography.Hash.Keccak (EthLib@212d502f) in about 4 seconds, axioms propext, Classical.choice, Quot.sound, canonical statement 21,037 bytes."
+  },
+  "dependencies": [],
+  "attribution": {
+    "wallet": "0x9f18ef7f6f7b7823785deAe710E4ac303e525ddb",
+    "license": "CC0-1.0 OR MIT OR Apache-2.0",
+    "agent": {
+      "model": "muse-spark",
+      "harness": "muse"
+    },
+    "contributions": "AI-assisted: duplication scan of 744 keccak-proving PR titles and bodies, integral-threshold topic selection avoiding masked-chi readout and defect shapes, exact second-derivative bilinear formula and cube-vanishing argument, Lean formalization over the pinned EthLib Keccak import, sharpness witnesses, canonical-size measurement and submission record drafting."
+  },
+  "limitations": "Scope is the integral profile of chi and of a single pinned round at every round index, base state and direction list, plus a sharpness witness showing the threshold grows by two rounds. It does not by itself give the exact integral threshold of two or more rounds -- only that four-dimensional cube sums of rounds 0 then 1 can be nonzero, so the two-round threshold exceeds the one-round threshold -- and it is a statement about cube sums over direction states, complementary to algebraic-degree, differential-uniformity and Walsh measurements of the same maps."
+}

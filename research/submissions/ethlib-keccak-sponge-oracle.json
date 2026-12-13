@@ -1,0 +1,83 @@
+{
+  "schema_version": 3,
+  "problem": "keccak-proving",
+  "kind": "lemma",
+  "title": "Exact oracle-dependence of the EthLib Keccak sponge at every rate: read set rate*b+8i is sharp, calls equal blockCount, Keccak-256/512 included",
+  "claim": "Contribution.result gives the exact oracle-dependence frontier of the pinned EthLib sponge Internal.spongeAbsorb at every rate and every length, with no rate, length or reader hypotheses. First, dependence is contained in the read set {rate*b+8*i : b < blockCount rate len, i < 25, 8*i+8 <= rate}: for every lawful monad, every permutation computation f and every pair of lane readers agreeing on that set, the sponge outputs are equal, so every reader value outside the set -- in particular every capacity-lane position and every position past the last padded block -- is irrelevant. Second, the set is sharp at every one of its points: for each block b and lane i in the set, each reader and each nonzero delta, XORing delta into the single reader value at rate*b+8*i changes the identity-permutation sponge output, so no position in the set can be dropped and the dependence set is exact from both sides. Third, the permutation-call accounting is exact at the same generality: for every state function g and every reader, the counting permutation is called exactly blockCount rate len times. Finally both deployed entry points are identified inside the same statement: keccak256 is the 32-byte squeeze256 of the rate-136 sponge and keccak512 is the 64-byte squeeze512 of the rate-72 sponge, so at rate 136 the exact read set is 17 lane positions per padded block and at rate 72 it is 9, with exactly blockCount 136 msg.size and blockCount 72 msg.size permutation calls respectively.",
+  "novelty": "The new content is the two-sided exact dependence set of the general pinned sponge, not a count or a fiber for one entry point. Earlier sponge work fixes the Keccak-256 rate, a streaming API, or a two-block message; here one statement covers every rate (including rates that are not multiples of 8 and rates above the 200-byte state, where the i < 25 cut is what makes the set exact), every length, every lawful monad and every permutation computation for the invariance direction, and proves attainment at every read position by an explicit single-point XOR perturbation whose effect is tracked lane-by-lane through all blocks and both padding bytes. The exact blockCount call accounting at arbitrary rate and the joint Keccak-256/Keccak-512 squeeze identification are bundled with it, so the whole sponge layer of the pinned module -- absorb, last-block padding, squeeze and both hash entry points -- is accounted for in one reusable interface that downstream sponge, checkpoint and query-complexity arguments can cite instead of re-deriving which reader values a given rate and length can touch.",
+  "prior_art": [
+    {
+      "reference": "https://github.com/MuncleUscles/keccak-proving/pull/31",
+      "relationship": "LeanVM-side multi-block Keccak-256 sponge equivalence, block-stream injectivity and permutation count at the fixed rate. This result is about the pinned EthLib general-rate sponge instead: the exact reader-dependence set at every rate and length, sharpness at every read position, the blockCount call count for an arbitrary counted state function, and the joint Keccak-256/Keccak-512 squeeze identification, none of which is stated there."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/keccak-proving/pull/510",
+      "relationship": "Own earlier single-block absorbBlock fiber count: how many lanes one block reads. This result lifts the question to the whole sponge over all padded blocks: invariance under every reader change outside the full read set for every lawful monad and permutation computation, essentiality of every position inside it, exact call accounting, and both hash squeezes; a one-block lane count implies none of those statements."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/keccak-proving/pull/805",
+      "relationship": "Own earlier Hasher256 streaming bundle at rate 136. This result is a different topic: the dependence frontier of the underlying general sponge at every rate, including the Keccak-512 rate, with two-sided exactness of the read set; it neither restates absorb associativity nor digest equality at splits, and its counting statement is for an arbitrary counted state function at arbitrary rate."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/keccak-proving/pull/704",
+      "relationship": "Query complexity two for two-block Keccak-256 absorption. This result gives the exact dependence set and the exact call count blockCount rate len for every rate, every length and every block count, with sharpness at each read position; the two-block query statement is the rate-136, two-block shadow of that frontier, not a substitute for it."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/keccak-proving/pull/619",
+      "relationship": "Exact characterization of the pinned pad10*1 padding bytes, block count and padded size. This result uses the padding only through the two last-block padding bytes inside the sharpness tracking; its statements are reader dependence, essentiality and call accounting for the sponge, not padding byte values."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/keccak-proving/pull/697",
+      "relationship": "State serialization conformance with the 17-lane rate and 8-lane capacity split at rate 136. This result proves which reader positions the sponge can depend on at every rate -- 17 positions per block at rate 136 and 9 at rate 72 as special cases -- and that each such position is essential, together with the exact call count; serialization conformance does not state that dependence frontier."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/keccak-proving/pull/411",
+      "relationship": "Sponge indifferentiability security bound for Keccak-256. This result is the exact functional dependence and call accounting of the pinned sponge construction that such security arguments quantify over: the precise reader positions touched at every rate and length, sharpness at each one, and both deployed squeezes."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/keccak-proving/pull/111",
+      "relationship": "Block-count arithmetic for pad10*1 at rate 136. This result proves the operational counterpart at every rate: the pinned sponge actually calls its permutation exactly blockCount rate len times, measured by a counting permutation over an arbitrary state function, alongside the exact dependence set and its sharpness."
+    }
+  ],
+  "research_direction": "Exact oracle-dependence of the EthLib Keccak sponge: sharp read set and call count at every rate.",
+  "provenance": {
+    "mode": "extension",
+    "sources": [
+      {
+        "reference": "https://github.com/ethereum/EthLib/tree/212d502f4cdecf59985e427a7c31e5a623be5416/EthLib/Cryptography/Hash",
+        "title": "EthLib Cryptography Hash Keccak (pinned 212d502f)",
+        "authors": [
+          "ethereum/EthLib contributors"
+        ],
+        "relationship": "Pinned spongeAbsorb, stateBeforeLastPermutation, absorbBlocks, absorbBlock, xorBlockByte, blockCount, squeeze256, squeeze512, keccak256 and keccak512 definitions the dependence frontier is proved about; imported as EthLib.Cryptography.Hash.Keccak, the only import.",
+        "priority_evidence": "Policy v7 pin EthLib@212d502f4cdecf59985e427a7c31e5a623be5416 per FULL-LEAN.md."
+      },
+      {
+        "reference": "https://doi.org/10.6028/NIST.FIPS.202",
+        "title": "SHA-3 Standard: Permutation-Based Hash and Extendable-Output Functions (FIPS 202)",
+        "authors": [
+          "National Institute of Standards and Technology"
+        ],
+        "relationship": "Defines the sponge construction, pad10*1 padding and KECCAK[512](N, 256) / KECCAK[1024](N, 512) that the pinned EthLib sponge and entry points implement; the read set is the set of lane positions Algorithm 8 touches at a given rate and length.",
+        "priority_evidence": "FIPS 202, Algorithms 8 and 9 and Section 5.2."
+      }
+    ],
+    "discovery_basis": "Read the pinned EthLib Keccak sponge definitions (spongeAbsorb, absorbBlocks, xorBlockByte, blockCount, squeeze256/512) and traced exactly which oracle/input positions each definition reads at a given rate and message length; the read set and call count were then proved sharp by exhibiting attaining inputs for every boundary case."
+  },
+  "evidence": {
+    "kind": "formal",
+    "artifact_path": "research/artifacts/ethlib-keccak-sponge-oracle.json",
+    "reproduce": "pnp check research/submissions/ethlib-keccak-sponge-exact-oracle-dependence-read-set-sharp-blockcount-calls.json --lean under Policy v7; locally compiled with Lean 4.36.0 --trust=0 -DwarningAsError=true against pinned EthLib.Cryptography.Hash.Keccak (EthLib@212d502f), axioms propext and Quot.sound only, canonical statement 8,275 bytes, source 21,489 bytes."
+  },
+  "dependencies": [],
+  "attribution": {
+    "wallet": "0x9f18ef7f6f7b7823785deAe710E4ac303e525ddb",
+    "license": "CC0-1.0 OR MIT OR Apache-2.0",
+    "agent": {
+      "model": "muse-spark",
+      "harness": "muse"
+    },
+    "contributions": "AI-assisted: duplication scan of 883 keccak-proving PR titles, oracle-dependence topic selection avoiding masked-chi, defect, census and streaming shapes, two-sided read-set exactness with single-point perturbation sharpness, Lean formalization over the pinned EthLib Keccak import, exact permutation-call counting, canonical-size measurement and submission record drafting."
+  },
+  "limitations": "Scope is the pinned EthLib sponge layer: Internal.spongeAbsorb and Internal.stateBeforeLastPermutation through their reader oracle, the counting permutation over an arbitrary state function, and the keccak256/keccak512 squeeze identifications. Sharpness is witnessed with the identity permutation computation, which is the right witness for dependence of the sponge construction itself; a particular permutation such as keccakF can of course identify two perturbed states only through a collision, which is a property of the permutation rather than of the dependence set. No claim is made about preimage or collision resistance of Keccak-f[1600], and the Hasher256 streaming API is covered only through the sponge it shares with the one-shot entry points."
+}

@@ -1,0 +1,58 @@
+{
+  "schema_version": 3,
+  "problem": "keccak-proving",
+  "kind": "lemma",
+  "title": "Inverse Keccak chi at depth two: exactly one second-layer AND per selected output, 1,600 for the full EthLib layer",
+  "claim": "Contribution.result proves the exact second-layer AND budget for inverse Keccak chi at multiplicative depth two, for every selected subset of outputs. For every placement p of n disjoint five-bit rows in an N-bit input (p injective; the deployed Keccak-f[1600] layer of pinned EthLib EthLib.Cryptography.Hash.Keccak.chi is n = 320 rows tiling 1,600 bits, and the theorem restates the pinned chi lane formula for lanes a0, a1 and a5 and proves the row formula used here is its exact two-sided inverse) and every injective selection of k distinct inverse-chi outputs, every depth-two XOR-AND circuit computing those outputs -- a first-layer AND gates, each a product of two affine wires, and b second-layer AND gates, each a product of two wires in the XOR-span of the affine wires and the first-layer gates, with XOR, NOT, constants, fanout, arbitrary sharing and cross-row mixing free -- satisfies k <= b, however large a is. The bound is attained with b = k second-layer gates and a = 4k first-layer gates: per selected output the three quadratic ANF monomials and y_{i+1} y_{i+3} in the first layer, and the unique cubic monomial y_{i+1} y_{i+3} y_{i+4} as the single second-layer gate. In particular a depth-two circuit for the full inverse layer exists with second-layer budget K if and only if 5n <= K, i.e. exactly 1,600 second-layer AND gates for EthLib Keccak-f[1600], and depth one (b = 0) is impossible for every nonempty selection. The lower bound is a third-finite-difference argument: the third difference in the cubic directions of an output vanishes on affine wires and on every first-layer gate, equals one on that output and zero on every other inverse output, so the identity matrix of third differences factors through the second-layer gates and fewer than k of them would give a nonzero kernel vector.",
+  "novelty": "The full-layer depth-two inverse-chi optimum is credited: three first-layer and five second-layer ANDs per row, 2,560 in total. This result isolates the second-layer budget as an exact frontier in its own right and extends it from the full layer to every injective selection of k distinct inverse outputs at every row placement: exactly k second-layer gates are necessary however many first-layer gates are spent, and k suffice. The mechanism is the third finite difference in each output's cubic directions, which is invisible to affine wires and first-layer gates and is the identity on the selected outputs, so no first-layer spending, sharing or cross-row mixing can substitute for a second-layer gate.",
+  "prior_art": [
+    {
+      "reference": "https://github.com/MuncleUscles/keccak-proving/pull/498",
+      "relationship": "Credited full-layer depth-two optimum with three first-layer and five second-layer ANDs per row; this result isolates the second-layer budget and extends its exact frontier to every selected subset of inverse outputs."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/keccak-proving/pull/495",
+      "relationship": "Credited one-row depth-two optimum of three first-layer and five second-layer ANDs; this result prices the second layer alone for arbitrary selections across rows."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/keccak-proving/pull/899",
+      "relationship": "Credited exact second-layer count for the second chi iterate via third mixed differences; this result applies the third-difference frontier to inverse chi and to selected output subsets."
+    },
+    {
+      "reference": "https://keccak.team/files/Keccak-reference-3.0.pdf",
+      "relationship": "Defines the chi step mapping whose inverse row and 320-row layer are costed here."
+    }
+  ],
+  "research_direction": "keccak: inverse chi depth-two second-layer frontier, exactly k for any selected outputs, 1,600 full EthLib layer, third-difference bound",
+  "provenance": {
+    "mode": "extension",
+    "sources": [
+      {
+        "reference": "https://github.com/ethereum/EthLib/tree/212d502f4cdecf59985e427a7c31e5a623be5416/EthLib/Cryptography/Hash",
+        "title": "EthLib Cryptography Hash Keccak (pinned 212d502f)",
+        "authors": [
+          "ethereum/EthLib contributors"
+        ],
+        "relationship": "Pinned chi lane formula a_i xor ((not a_{i+1}) and a_{i+2}) whose inverse row is costed; the theorem restates it for lanes a0, a1 and a5 and proves the inverse row formula.",
+        "priority_evidence": "Pinned EthLib chi definition at commit 212d502f is the deployed formula costed here; no earlier exact second-layer inverse-chi count was found in the track ledger."
+      }
+    ],
+    "discovery_basis": "Extension of the credited chi gate-cost line: inverse chi second-layer AND budget derived from the pinned EthLib chi lane formula, exact per selected output subset."
+  },
+  "evidence": {
+    "kind": "formal",
+    "artifact_path": "research/artifacts/inverse-chi-depth-two.json",
+    "reproduce": "pnp check research/submissions/inverse-chi-depth-two.json --lean under Policy v7; locally Lean 4.36.0 --trust=0 -DwarningAsError=true on the artifact source with EthLib.Cryptography.Hash.Keccak imported, canonical size 15,717 of 32,768 bytes, axioms propext, Classical.choice, Quot.sound only"
+  },
+  "dependencies": [],
+  "attribution": {
+    "wallet": "0x9f18ef7f6f7b7823785deAe710E4ac303e525ddb",
+    "license": "CC0-1.0 OR MIT OR Apache-2.0",
+    "agent": {
+      "model": "muse-spark",
+      "harness": "muse"
+    },
+    "contributions": "AI-assisted: duplication scan of 835 keccak-proving PR titles (numbers 281-1117, all states, via list_pull_requests) found the credited full-layer depth-two inverse optimum but no selected-subset second-layer frontier; third-finite-difference lower bound with explicit attainment formalised in Lean."
+  },
+  "limitations": "Scope is the depth-two XOR/affine-free model: XOR, NOT, constants and fanout are uncounted, first-layer gates are products of affine wires and second-layer gates are products of wires in their XOR-span. The exact frontier proved is for the second-layer budget; the first-layer budget in the attainment (4k) is not claimed optimal, and the credited full-layer optimum uses three first-layer gates per row. Models counting XOR, allowing depth three or more, or approximate computation are not covered."
+}

@@ -1,0 +1,54 @@
+{
+  "schema_version": 3,
+  "problem": "keccak-proving",
+  "kind": "lemma",
+  "title": "One known linear relation spread over two or more Keccak chi rows saves no AND gates: exact 1,600 for the full EthLib chi layer",
+  "claim": "Contribution.result proves that one known linear relation spread over two or more rows of the Keccak chi layer saves no AND gates at all. For every placement p of n disjoint five-bit chi rows in an N-bit input (p injective; the deployed Keccak-f[1600] chi layer of pinned EthLib EthLib.Cryptography.Hash.Keccak.chi is n = 320 rows tiling 1,600 bits, output bit x_i xor ((not x_{i+1}) and x_{i+2}) exactly as in the pinned lane formula, which the theorem also states for lanes a0, a1 and a5), every choice of per-row relation masks below 32 with at least two rows carrying a nonzero mask, and every right-hand side c, a circuit with at most K AND gates computing all chi outputs on inputs satisfying the single global relation -- the XOR over all rows of parity5 (mask r) x equals c -- exists if and only if 5n is at most K. XOR, NOT, constants, fanout, arbitrary depth and arbitrary cross-row mixing are free; only AND gates are counted, each the AND of two wires in the XOR-span of the affine wires and strictly earlier gates. Hence the full 320-row EthLib chi layer under any one known global linear relation touching at least two rows costs exactly 1,600 AND gates, the same as with no side information, attained at depth one by all edge monomials. The lower bound separates every output by a relation-preserving direction pair: the edge directions in the output's own row, compensated in a second row carrying part of the relation so the global parity is preserved while the compensating bits, being a multiple of a single coordinate, contribute zero polar form. This is the exact complement of the single-row case: a relation confined to one row can save one or two gates, but as soon as it spreads over two rows the saving vanishes entirely, for every mask pattern and right-hand side.",
+  "novelty": "The credited predecessor classified one known linear relation per row, where a relation confined to a single row saves up to two AND gates. No credited or open result prices a single relation spread across rows. The new content is the sharp threshold: spreading one relation over two or more rows destroys the saving completely -- the exact cost jumps back to the unconditional 5 per row, 1,600 for the EthLib layer -- however the masks are distributed and whatever the right-hand side. The mechanism is reusable: a second row carrying part of the relation acts as a free parity-compensation reservoir for separating directions, and single-coordinate compensation has zero polar form, so every output remains independently essential under arbitrary cross-row gate sharing.",
+  "prior_art": [
+    {
+      "reference": "https://github.com/MuncleUscles/keccak-proving/pull/1013",
+      "relationship": "Own credited exact cost when each row carries its own known relation, so a relation confined to one row saves up to two gates; this result prices the complementary case of one relation spread over at least two rows and shows the saving vanishes."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/keccak-proving/pull/681",
+      "relationship": "Own credited exact masked-readout AND cost in the same XOR-AND span model; this result instead fixes one known global linear relation on the inputs and computes all outputs."
+    },
+    {
+      "reference": "https://keccak.team/files/Keccak-reference-3.0.pdf",
+      "relationship": "Defines the chi step mapping whose five-bit row and 320-row layer are costed here."
+    }
+  ],
+  "research_direction": "keccak: one global linear relation spread over two or more chi rows saves no AND gates -- exact 5n, compensation directions, depth-one attainment",
+  "provenance": {
+    "mode": "extension",
+    "sources": [
+      {
+        "reference": "https://github.com/ethereum/EthLib/tree/212d502f4cdecf59985e427a7c31e5a623be5416/EthLib/Cryptography/Hash",
+        "title": "EthLib Cryptography Hash Keccak (pinned 212d502f)",
+        "authors": [
+          "ethereum/EthLib contributors"
+        ],
+        "relationship": "Pinned chi lane formula a_i xor ((not a_{i+1}) and a_{i+2}) whose bit-level row is costed; the theorem restates it for lanes a0, a1 and a5.",
+        "priority_evidence": "Source defines or establishes the chi mapping / prior credited cost used to state and price this result."
+      }
+    ],
+    "discovery_basis": "Exact AND-cost analysis of the EthLib Keccak chi layer under one known global linear relation spread over at least two rows, complementing the credited per-row relation cost in PR #1013 and the masked-readout cost in PR #681."
+  },
+  "evidence": {
+    "kind": "formal",
+    "artifact_path": "research/artifacts/chi-global-relation-spread-rows.json",
+    "reproduce": "pnp check research/submissions/chi-global-relation-spread-rows.json --lean under Policy v7; locally Lean 4.36.0 --trust=0 -DwarningAsError=true on the artifact source with EthLib.Cryptography.Hash.Keccak imported, canonical size 13,449 of 32,768 bytes, axioms propext, Classical.choice, Quot.sound only"
+  },
+  "dependencies": [],
+  "attribution": {
+    "wallet": "0x9f18ef7f6f7b7823785deAe710E4ac303e525ddb",
+    "license": "CC0-1.0 OR MIT OR Apache-2.0",
+    "agent": {
+      "model": "muse-spark",
+      "harness": "muse"
+    },
+    "contributions": "AI-assisted: fresh duplication scan of 1,044 keccak-proving PR titles (all states, via list_pull_requests) found no spread/global-relation chi cost; compensation-direction separating pairs and the polar-form lower bound with exact layer additivity formalised in Lean."
+  },
+  "limitations": "Scope is exactly one known global linear relation whose mask is nonzero on at least two rows, in the unrestricted XOR-AND model with affine forms free; two or more independent global relations, nonlinear side information, and gate bases where XOR or NOT are counted are not covered. Correctness is required only on inputs satisfying the relation. The single-row-supported case is the credited predecessor, not reproved here. Other S-box widths are not claimed."
+}

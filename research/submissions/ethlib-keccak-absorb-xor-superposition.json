@@ -1,0 +1,83 @@
+{
+  "schema_version": 3,
+  "problem": "keccak-proving",
+  "kind": "lemma",
+  "title": "Exact XOR-superposition algebra of the EthLib Keccak absorb layer at every rate: blocks, multi-block and pre-permutation states compose, commute, cancel",
+  "claim": "Contribution.result gives the exact XOR-superposition algebra of the pinned EthLib Keccak absorb layer at every rate, with no rate, length, start, index or reader hypotheses. At block level, absorbing reader r1 then r2 at the same start equals absorbing the pointwise XOR reader, block absorptions at arbitrary rates and starts commute, and absorbing the same block twice cancels to the original state. The same three laws hold for multi-block absorption Internal.absorbBlocks under the identity permutation: superposition of readers, commutation of two multi-block absorptions with arbitrary block counts and starts, and exact cancellation. They lift to the whole pre-permutation sponge state: Internal.stateBeforeLastPermutation of the XOR of two readers equals the second reader's multi-block and last-block translation applied to the first reader's pre-permutation state, padding included exactly once, so at rate 136 and rate 72 this is the superposition law of the Keccak-256 and Keccak-512 absorbing phases before their final permutations. The lane and byte translations State.xorLane and Internal.xorBlockByte satisfy the same algebra -- superposition, commutation at arbitrary indices, positions and rates, and cancellation -- and every pair among block absorption, lane XOR and byte XOR commutes. Finally the identity block translations are classified exactly and sharply: absorbBlock acts as the identity on every state iff the reader vanishes at every read position start+8i with i<25 and 8i+8<=rate, so any nonzero value at a read position moves the state and no smaller vanishing set suffices.",
+  "novelty": "The new content is the composition algebra of the absorb layer as a whole, not a dependence set, a split, a fiber or a defect for one operation. Earlier work counts which reader positions the sponge touches, splits absorbBlocks at a seam, or classifies when one byte or lane XOR is dropped; none states that reader superposition is preserved by block absorption, by multi-block absorption and by the padded pre-permutation state at every rate -- including rates that are not multiples of 8, rates above the 200-byte state and rate zero, where the lane cut is what makes the laws exact -- nor that all absorb translations commute and cancel with each other. The pre-permutation law is the reusable form: a differential or mask reader can be moved across the entire absorbing phase, through every full block, the last block and both padding bytes, and applied as an explicit translation of the unmasked state, which is the interface differential, masking and superposition arguments over the pinned sponge need. The exact identity classification shows the translation action is faithful exactly on the read positions, so the algebra loses no information there.",
+  "prior_art": [
+    {
+      "reference": "https://github.com/MuncleUscles/keccak-proving/pull/966",
+      "relationship": "Own earlier exact reader-dependence set and permutation-call count of the general sponge. This result is the complementary composition law: how two readers combine under XOR through block, multi-block and pre-permutation absorption, with commutation and cancellation of every absorb translation; knowing which positions are read does not state how superimposed readers compose."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/keccak-proving/pull/949",
+      "relationship": "Splitting one absorbBlocks run into m+n consecutive blocks with no seam permutation. This result composes two different readers over the same blocks by pointwise XOR, commutes absorptions with different counts and starts, and cancels a repeated absorption; a seam split of a single reader implies none of those laws."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/keccak-proving/pull/905",
+      "relationship": "Fiber and entropy accounting for duplex absorption and overwriting. This result is the functional superposition algebra of the pinned absorb operations themselves at every rate, including the padded pre-permutation state; fiber cardinalities do not give the composition, commutation and cancellation identities."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/keccak-proving/pull/929",
+      "relationship": "When a single padding byte is absorbed or dropped. This result uses xorBlockByte as one translation in a commuting family with block absorption and lane XOR, proves its cancellation, and lifts superposition through the whole absorbing phase; the single-byte frontier states none of that algebra."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/keccak-proving/pull/603",
+      "relationship": "Own earlier classification of when one xorLane is the identity. This result proves xorLane superposition and commutation and that lane translations commute with block and byte absorption inside the whole absorb algebra; an identity classification for one operation does not compose two readers."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/keccak-proving/pull/510",
+      "relationship": "Own earlier count of lanes one absorbBlock reads. This result is about composing absorbBlock translations -- superposition of readers, commutation across rates and starts, cancellation, and the exact identity classification -- and lifting those laws to multi-block and pre-permutation absorption, which a lane count does not state."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/keccak-proving/pull/823",
+      "relationship": "Affine-translation symmetries of a full Keccak round are trivial once chi and iota act. This result is the exact translation algebra of the absorb layer before any permutation round, where superposition holds without exception at every rate; the round-symmetry result explains why the law stops at the permutation, not what it is before it."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/keccak-proving/pull/419",
+      "relationship": "Linearity of the theta step mapping inside the permutation. This result is superposition for the sponge absorb operations -- absorbBlock, absorbBlocks and stateBeforeLastPermutation -- a different subsystem with readers, rates, starts and padding, none of which theta linearity addresses."
+    }
+  ],
+  "research_direction": "Exact XOR-superposition algebra of the EthLib Keccak absorb layer at every rate: composition, commutation and cancellation of block absorption.",
+  "provenance": {
+    "mode": "extension",
+    "sources": [
+      {
+        "reference": "https://github.com/ethereum/EthLib/tree/212d502f4cdecf59985e427a7c31e5a623be5416/EthLib/Cryptography/Hash",
+        "title": "EthLib Cryptography Hash Keccak (pinned 212d502f)",
+        "authors": [
+          "ethereum/EthLib contributors"
+        ],
+        "relationship": "Pinned absorbBlock, absorbBlocks, stateBeforeLastPermutation, xorBlockByte, blockLane and State.xorLane definitions the superposition algebra is proved about; imported as EthLib.Cryptography.Hash.Keccak, the only import.",
+        "priority_evidence": "Policy v7 pin EthLib@212d502f4cdecf59985e427a7c31e5a623be5416 per FULL-LEAN.md."
+      },
+      {
+        "reference": "https://doi.org/10.6028/NIST.FIPS.202",
+        "title": "SHA-3 Standard: Permutation-Based Hash and Extendable-Output Functions (FIPS 202)",
+        "authors": [
+          "National Institute of Standards and Technology"
+        ],
+        "relationship": "Defines the sponge absorbing phase, pad10*1 padding and KECCAK[512](N, 256) / KECCAK[1024](N, 512) that the pinned EthLib absorb layer implements; superposition is the XOR structure of Algorithm 8 step 6 before the permutation is applied.",
+        "priority_evidence": "FIPS 202, Algorithms 8 and 9 and Section 5.2."
+      }
+    ],
+    "discovery_basis": "Direct inspection of the pinned EthLib Keccak absorb operations (absorbBlock, absorbBlocks, stateBeforeLastPermutation, xorLane, xorBlockByte) and their translation structure at every rate."
+  },
+  "evidence": {
+    "kind": "formal",
+    "artifact_path": "research/artifacts/ethlib-keccak-absorb-xor-superposition.json",
+    "reproduce": "pnp check research/submissions/ethlib-keccak-absorb-xor-superposition.json --lean under Policy v7; locally compiled with Lean 4.36.0 --trust=0 -DwarningAsError=true against pinned EthLib.Cryptography.Hash.Keccak (EthLib@212d502f), axioms propext and Quot.sound only, canonical statement 13,341 bytes, source 21,119 bytes."
+  },
+  "dependencies": [],
+  "attribution": {
+    "wallet": "0x9f18ef7f6f7b7823785deAe710E4ac303e525ddb",
+    "license": "CC0-1.0 OR MIT OR Apache-2.0",
+    "agent": {
+      "model": "muse-spark",
+      "harness": "muse"
+    },
+    "contributions": "AI-assisted: fresh duplication scan of 967 keccak-proving PR titles via list_pull_requests (numbers 1 to 971), superposition-algebra topic selection avoiding the pending sponge-dependence, streaming, split, squeeze and defect shapes, lane-wise composition/commutation/cancellation formalization over the pinned EthLib Keccak import, exact identity-translation classification, canonical-size measurement and submission record drafting."
+  },
+  "limitations": "Scope is the pinned EthLib absorb layer: Internal.absorbBlock, Internal.absorbBlocks and Internal.stateBeforeLastPermutation under the identity permutation, plus State.xorLane and Internal.xorBlockByte. Superposition is a property of absorption itself; a general permutation computation between blocks, such as keccakF, does not preserve it, and no claim is made that it does -- the pre-permutation statement is exactly the point where the law holds before the final permutation is applied. No claim is made about collision or preimage resistance, and the Hasher256 streaming API is covered only through the absorb operations it shares with the sponge."
+}

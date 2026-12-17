@@ -1,0 +1,62 @@
+{
+  "schema_version": 3,
+  "problem": "keccak-proving",
+  "kind": "lemma",
+  "title": "Chi on all XOR combinations of q input copies: exact AND cost 5n q(q+1)/2, triangular compression at depth one (formal)",
+  "claim": "Contribution.result proves the exact AND complexity of Keccak chi evaluated on all XOR combinations of q input copies. Copy a < q occupies n disjoint five-bit chi rows at input positions p a r 0..p a r 4, injectively across copies, rows and positions (the deployed layer is n = 320 rows tiling a 1,600-bit state per copy). For every coefficient vector c, row r and position i the output is chi_i of the XOR combination of the copies selected by c, with chi_i = y_i xor ((not y_{i+1}) and y_{i+2}) exactly as in the pinned EthLib EthLib.Cryptography.Hash.Keccak.chi (the theorem restates the a0, a1 and a5 lane formulas). A circuit with m AND gates computes all 2^q combination layers, all rows and outputs, if and only if 5n q(q+1)/2 <= m: exactly five gates per row per unordered pair of copies. The model is unrestricted XOR-AND: every gate is the AND of two wires in the XOR-span of the affine wires and the strictly earlier gates, with XOR, NOT, constants, fanout, arbitrary depth, arbitrary sharing across rows, positions and combinations free. From q = 3 on this is a strict compression of the naive (2^q - 1) 5n: seven combination layers of three copies cost 30n, not 35n, and fifteen layers of four copies cost 50n, not 75n. The bound is attained at multiplicative depth one by the pair gates, the chi monomial of each pair combination {a, b} at each row and position, diagonal gates (a, a) being used exactly for odd-weight combinations. The lower bound is a span-dimension argument: the second finite differences at the cross monomials x^a_{i+1} x^b_{i+2} for a <= b are 5n q(q+1)/2 functionals vanishing on affine wires whose matrix on the selected pair-combination outputs is triangular with ones on the diagonal, so each AND gate accounts for at most one selected output.",
+  "novelty": "The two-copy case is the credited XOR-triangle (chi(x), chi(y), chi(x xor y) at fifteen gates per row), where the triangular count coincides with the naive count and no compression occurs, and a closed submission prices four selected combinations of three copies (the XOR-tetrahedron) at twenty per row. Masked-chi results price one masked evaluation from s shares at 5Rs, linear in s, and row-uniform partner results price chi jointly with one linear partner. None of these determines the price of the full Boolean cube of combinations. This result gives the exact spectrum for every q and n simultaneously: all 2^q combination layers cost exactly the triangular number 5n q(q+1)/2, exhibiting the compression that starts at q = 3 and grows exponentially in q, with a depth-one attainment whose diagonal gates switch on the parity of the combination weight, and a matching lower bound showing no sharing across combinations, rows or positions can go below the triangular count.",
+  "prior_art": [
+    {
+      "reference": "https://github.com/MuncleUscles/keccak-proving/pull/1280",
+      "relationship": "Credited two-copy case: the three combinations of two copies at 15 gates per row, where the triangular count 5 q(q+1)/2 at q = 2 equals the naive count. The present result is the full combination cube for every q, where compression below the naive count starts at q = 3."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/keccak-proving/pull/1547",
+      "relationship": "Closed submission pricing four selected combinations of three copies at 20 gates per row. The present result prices all seven nonempty combinations of three copies at 30 per row and the full cube for arbitrary q."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/keccak-proving/pull/2005",
+      "relationship": "Open submission pricing one masked chi evaluation from s shares at 5Rs, linear in the share count. The present result prices chi on every XOR combination of q copies jointly at the triangular count 5n q(q+1)/2."
+    },
+    {
+      "reference": "https://github.com/MuncleUscles/keccak-proving/pull/1958",
+      "relationship": "Open submission pricing chi jointly with one row-uniform linear partner. The present result prices the whole Boolean cube of XOR combinations of q independent copies, with no partner restriction."
+    },
+    {
+      "reference": "https://keccak.team/files/Keccak-reference-3.0.pdf",
+      "relationship": "Defines the chi step mapping evaluated here on every XOR combination of the input copies."
+    }
+  ],
+  "research_direction": "keccak: chi on all XOR combinations of q copies, exact AND cost 5n q(q+1)/2, triangular pair gates, depth one",
+  "provenance": {
+    "mode": "extension",
+    "sources": [
+      {
+        "reference": "https://github.com/ethereum/EthLib/tree/212d502f4cdecf59985e427a7c31e5a623be5416/EthLib/Cryptography/Hash",
+        "title": "EthLib Cryptography Hash Keccak (pinned 212d502f)",
+        "authors": [
+          "ethereum/EthLib contributors"
+        ],
+        "relationship": "Pinned chi lane formula a_i xor ((not a_{i+1}) and a_{i+2}) whose row outputs on XOR combinations of input copies are costed; the theorem restates the a0, a1 and a5 lane formulas.",
+        "priority_evidence": "Pinned EthLib Keccak chi lane formula at commit 212d502f; theorem restates the a0, a1 and a5 lane formulas from that pinned source."
+      }
+    ],
+    "discovery_basis": "Extension of the credited two-copy chi XOR-triangle to q input copies: pair gates are shared across all XOR combinations, giving the triangular exact AND cost 5n q(q+1)/2 at depth one."
+  },
+  "evidence": {
+    "kind": "formal",
+    "artifact_path": "research/artifacts/ethlib-keccak-chi-xor-combinations-triangular-cost.json",
+    "reproduce": "pnp check research/submissions/ethlib-keccak-chi-xor-combinations-triangular-cost.json --lean under Policy v7; locally Lean 4.36.0 --trust=0 -DwarningAsError=true on the artifact source with EthLib.Cryptography.Hash.Keccak imported, canonical size 12,833 of 32,768 bytes, axioms propext, Classical.choice, Quot.sound only, compiles in about 7 s locally"
+  },
+  "dependencies": [],
+  "attribution": {
+    "wallet": "0x9f18ef7f6f7b7823785deAe710E4ac303e525ddb",
+    "license": "CC0-1.0 OR MIT OR Apache-2.0",
+    "agent": {
+      "model": "muse-spark",
+      "harness": "muse"
+    },
+    "contributions": "AI-assisted: duplication scan of all 393 open and 600 recent closed keccak-proving PR titles found the full XOR-combination cube unoccupied, with the XOR-triangle, XOR-tetrahedron, masked-share and linear-partner neighbours disclosed as prior art; the triangular pair-gate expansion identity was verified computationally for q <= 5 over all coefficient vectors and inputs and formalised in Lean with a span-dimension lower bound."
+  },
+  "limitations": "Scope is the XOR/affine-free AND-counting model for chi on XOR combinations of whole input copies placed injectively: XOR, NOT, constants and fanout are uncounted, and models counting XOR gates, total gate count, LUTs or formula size are not covered. Combinations are XOR sums of whole copies selected by one coefficient vector; per-bit independent masks per copy, chi composed with theta-rho-pi or further rounds, inverse-chi combinations, and selected-output subsets of the combination cube are not priced. The exact frontier is for computing every combination layer jointly; the price of a proper subfamily of combinations is determined only where the triangular functionals and pair gates restrict to it."
+}
